@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[65367,["/propozice-azelkomplet-next/_next/static/chunks/07val~w_l~9xk.js","/propozice-azelkomplet-next/_next/static/chunks/11w5ys6zjyfnn.js"],"ViewportBoundary"]
+3:I[65367,["/propozice-azelkomplet-next/_next/static/chunks/07val~w_l~9xk.js","/propozice-azelkomplet-next/_next/static/chunks/11w5ys6zjyfnn.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AZ Elkomplet — výroba rozvaděčů NN | Bučovice"}],["$","meta","1",{"name":"description","content":"AZ ELKOMPLET - MaR s.r.o. — výroba rozvaděčů nízkého napětí od roku 2001. Schneider Electric, Siemens, ABB, Rittal, Hager. Bučovice, Slavkovská 80."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"WJUPc6Ei3moOXkR-RTSFI"}
